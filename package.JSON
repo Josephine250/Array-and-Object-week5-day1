@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "start": "node day1.js"
+    "start": "node day2.js"
   }
 }
